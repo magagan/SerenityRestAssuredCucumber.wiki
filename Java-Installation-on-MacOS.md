@@ -1,4 +1,4 @@
-1. Download and install jdk 1.8 [JDK 1.8](http://bit.ly/javaJdkDownload)
+1. Download and install [JDK 1.8](http://bit.ly/javaJdkDownload)
 1. add JAVA_HOME to bash_profile 
 * Terminal: **vi ~/.bash_profile**
 ```bash
